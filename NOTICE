@@ -1,0 +1,7 @@
+This repository documents how to build a USB-CDC variant of ESP32 Marauder.
+It does not include the ESP32 Marauder source code or prebuilt Marauder
+firmware images. Obtain those from:
+
+  https://github.com/justcallmekoko/ESP32Marauder
+
+ESP32 Marauder is licensed under the GNU General Public License v3.0.

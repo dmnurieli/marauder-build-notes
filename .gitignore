@@ -1,0 +1,13 @@
+/src/
+/firmware/
+/firmware-usbcdc/
+/build/
+/arduino/
+/output/
+.venv/
+*.bin
+*.elf
+*.map
+*.log
+*.tgz
+.DS_Store
